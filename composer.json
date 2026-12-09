@@ -27,7 +27,6 @@
     "ext-libxml": "*",
     "ext-mbstring": "*",
     "ext-json": "*",
-    "ext-zip": "*",
     "guzzlehttp/guzzle": "^6.0|^7.0",
     "illuminate/notifications": "^9.0|^10.0|^11.0|^12.0|^13.0",
     "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0"
